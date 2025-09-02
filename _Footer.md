@@ -1,0 +1,1 @@
+**configured** | _"Once set, Simple get."_ | [Issues](https://github.com/CarmJos/configured/issues) | [License](https://github.com/CarmJos/configured/blob/master/LICENSE) | 
